@@ -17,15 +17,27 @@
 
 Sou formada em **Análise e Desenvolvimento de Sistemas** pela **Unisinos** e trabalho como **Assistente de QA**, com foco em testes e qualidade de software.
 
-Nos estudos de desenvolvimento, meu foco é **Python**, **Selenium** e **modelagem de bancos de dados SQL**. Também pratico versionamento com **Git e GitHub**.
+- 🔍 **Atuação:** testes e qualidade de software
+- 🌱 **Estudando:** Python, Selenium e modelagem de bancos de dados SQL
+- 🔧 **Praticando:** versionamento com Git e GitHub
+
+## 🚀 Estudos e projetos
+
+| Repositório | Sobre | Tecnologia |
+|---|---|---|
+| [projeto-python](https://github.com/kallianaa/projeto-python) | Exercícios e aulas do meu estudo de Python | Python |
+| [gestao-custos](https://github.com/kallianaa/gestao-custos) | Prática de Spring Boot com o tema de gestão de custos | Java, Spring Boot |
 
 ## 🛠️ Tecnologias e ferramentas
 
 <p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=java,spring,python,mysql,git,docker,js,html,css,github,idea,vscode&amp;perline=6"
-    alt="Java, Spring Boot, Python, MySQL, Git, Docker, JavaScript, HTML, CSS, GitHub, IntelliJ IDEA e VS Code"
-  >
+  <strong>Foco atual</strong><br>
+  <img src="https://skillicons.dev/icons?i=python,selenium,mysql,git,github,vscode" alt="Python, Selenium, MySQL, Git, GitHub e VS Code">
+</p>
+
+<p align="center">
+  <strong>Também já pratiquei</strong><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,js,html,css,docker,idea" alt="Java, Spring Boot, JavaScript, HTML, CSS, Docker e IntelliJ IDEA">
 </p>
 
 ## 🕹️ Atividade no GitHub
